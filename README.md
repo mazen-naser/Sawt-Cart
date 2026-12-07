@@ -78,8 +78,15 @@ The project includes a digital marketing plan built on the SOSTAC framework (Sit
 - The app's main flow works with a screen reader.
 - Testing with at least 3 blind or low-vision users.
 
+
 **Marketing (plan targets)**
 - Waitlist sign-ups.
 - Engagement rate on social posts.
 - Awareness video views and completion rate.
 - Share of content by pillar matches the planned mix: 25% product information, 25% independent shopping, 20% real stories, 15% trust, 15% community.
+
+
+
+**Project Files**
+
+[Click here](https://drive.google.com/drive/folders/15ZghcOZXg9YxG-CQn6jEgWH0vkJGXdIy?usp=sharing)
