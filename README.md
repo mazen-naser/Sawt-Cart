@@ -27,7 +27,7 @@ The project includes a digital marketing plan built on the SOSTAC framework (Sit
 |---|------|------|
 | 1 | Mazen AbdElnaser AboElsoud Mahmoud | SOSTAC and market analysis, presentation maker |
 | 2 | Ahmad Amr Ahmad Gamal | Visual identity and content writing |
-| 3 | Omar Elganzory | Application maker & Designer | Situational & Market analysis
+| 3 | Omar Elganzory | Application maker & Designer, Situational & Market analysis
 
 ## Instructor
 
